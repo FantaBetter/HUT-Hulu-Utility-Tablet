@@ -1,19 +1,16 @@
-# HUT-Hulu-Utility-Tablet
-HUT (Hulu Utility Tablet) is a Gorilla Tag utility tablet designed to bring useful tools, features, and quality-of-life improvements into one easy-to-use interface. Built with performance and simplicity in mind, HUT aims to make modding more convenient while keeping everything clean and accessible.
-
 <table>
 <tr>
-<td valign="top" width="60%">
+<td valign="top" width="65%">
 
 ===**Hulu utility tablet**==
 * Room
   * Disconnect
-  * Join Random                                                     
-  * Reconnect                                                       
-  * List Players                                                    
+  * Join Random
+  * Reconnect
+  * List Players
 * Environment
-  * Map loader                                
-    * Load Forest                                                   
+  * Map loader
+    * Load Forest
     * Load City
     * Load Canyons
     * Load Mountains
@@ -67,31 +64,17 @@ HUT (Hulu Utility Tablet) is a Gorilla Tag utility tablet designed to bring usef
   * Open Presets Folderzzz
 
 </td>
-<td valign="middle" align="center">
 
-# H   H
-## H   H
-### HHHHH
-### H   H
-### H   H
+<td align="center" valign="middle">
 
-# U   U
-## U   U
-### U   U
-### U   U
-### UUUUU
-
-# L
-## L
-### L
-### L
-### LLLLL
-
-# U   U
-## U   U
-### U   U
-### U   U
-### UUUUU
+<pre>
+██╗  ██╗██╗   ██╗██╗     ██╗   ██╗
+██║  ██║██║   ██║██║     ██║   ██║
+███████║██║   ██║██║     ██║   ██║
+██╔══██║██║   ██║██║     ██║   ██║
+██║  ██║╚██████╔╝███████╗╚██████╔╝
+╚═╝  ╚═╝ ╚═════╝ ╚══════╝ ╚═════╝
+</pre>
 
 </td>
 </tr>
