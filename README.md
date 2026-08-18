@@ -19,6 +19,10 @@
 
 **HULU UTILITY TABLET**
 
+**links**
+https://huluutilitytablett.base44.app/
+https://discord.gg/AjvfqKTXat
+
 `🟢 Open Source` • `🦍 Gorilla Tag` • `⚡ Utilities` • `🛠️ In Development`
 
 </div>
