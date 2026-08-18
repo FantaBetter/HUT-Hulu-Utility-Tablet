@@ -1,5 +1,8 @@
 # 🦍 HUT — Hulu Utility Tablet
 
+# Yes i know this is ai but i cant be assed to do it myself so ye idc
+
+
 > ### ⚡ The all-in-one utility tablet for Gorilla Tag
 
 **HUT (Hulu Utility Tablet)** is a Gorilla Tag utility tablet designed to bring useful tools, features, and quality-of-life improvements into one easy-to-use interface. 
