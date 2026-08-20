@@ -1,6 +1,5 @@
 # HUT — Hulu Utility Tablet
 
-yeah i know this is ai, i can't be bothered to write all of this myself
 
 HUT (Hulu Utility Tablet) is a Gorilla Tag utility tablet with a bunch of useful stuff in one menu.
 
