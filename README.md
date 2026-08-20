@@ -1,12 +1,8 @@
-# 🦍 HUT — Hulu Utility Tablet
+# HUT — Hulu Utility Tablet
 
-# Yes i know this is ai but i cant be assed to do it myself so ye idc
+yeah i know this is ai, i can't be bothered to write all of this myself
 
-
-> ### ⚡ The all-in-one utility tablet for Gorilla Tag
-
-**HUT (Hulu Utility Tablet)** is a Gorilla Tag utility tablet designed to bring useful tools, features, and quality-of-life improvements into one easy-to-use interface. 
-<br>
+HUT (Hulu Utility Tablet) is a Gorilla Tag utility tablet with a bunch of useful stuff in one menu.
 
 <div align="center">
 
@@ -21,137 +17,93 @@
 
 **HULU UTILITY TABLET**
 
-**links**
-https://huluutilitytablett.base44.app/
-https://discord.gg/AjvfqKTXat
+[Website](https://huluutilitytablett.base44.app/) • [Discord](https://discord.gg/AjvfqKTXat)
 
-`🟢 Open Source` • `🦍 Gorilla Tag` • `⚡ Utilities` • `🛠️ In Development`
+`Open Source` • `Gorilla Tag` • `Utilities` • `WIP`
 
 </div>
 
 ---
 
-## 🧰 Features
+## Features
 
-### 🌐 Room
+| Tablet                     | World          | Room         |
+| -------------------------- | -------------- | ------------ |
+| **Offset**                 | **World Time** | **Room**     |
+| Position +/-               | Morning        | Disconnect   |
+| Rotation +/-               | Day            | Join Random  |
+|                            | Evening        | Reconnect    |
+| **Selector**               | Midnight       | List Players |
+| Size +/-                   | Toggle Rain    |              |
+| Position +/-               |                |              |
+| Hand / Fingers / Fingertip | **Maps**       | **Presets**  |
+|                            | Forest         | Save Preset  |
+| **Appearance**             | City           |              |
+| Simple Colors              | Canyons        |              |
+| Better Colors              | Mountains      |              |
+|                            | Beach          |              |
+| **Nametags**               | Caves          |              |
+| Hz                         | Old Caves      |              |
+| Ping                       | Clouds         |              |
+| Platform                   | Basement       |              |
+| Special Cosmetics          | Monke Blocks   |              |
+| HUT User                   | Critters       |              |
+|                            | Mansion !      |              |
+|                            | Gorilla Corp ! |              |
+|                            | Sewers !       |              |
+|                            | V.I.M Room +   |              |
 
-* Disconnect
-* Join Random
-* Reconnect
-* List Players
-
-### 🌎 Environment
-
-#### 🗺️ Map Loader
-
-* Load Forest
-* Load City
-* Load Canyons
-* Load Mountains
-* Load Beach
-* Load Caves
-* Load Old Caves
-* Load Clouds
-* Load Basement
-* Load Monke Blocks
-* Load Critters
-* Load Mansion !
-* Load Gorilla Corp !
-* Load Sewers ! (dis might be same as mansion)
-* Load V.I.M Room +
-
-> ⚠️ **Compatibility Notice**
->
-> idk if some of the above work, imma mark em with ! if they might be inaccssessible or + if they need something to be accessed
-
-#### 🌤️ World
-
-* Set Morning
-* Set Day
-* Set Evening
-* Set Midnight
-* Toggle Rain
+`!` = might not be accessible
+`+` = requires something else to access
 
 ---
 
-## ⚙️ Settings
+## Colors
 
-### 📱 Tablet
-
-#### 📐 Offset
-
-* Position -/+
-* Rotation -/+
-
-#### 🎯 Selector
-
-* Selector Size -/+
-* Selector Position -/+ (infront of hand, inbetween fingers, on fingertip)
-
-#### 🎨 Appearance
-
-**Simple Colors -/+**
-
-> red, orange, yellow, green, cyan, blue, pink, purple, black, white
-
-**Better Colors -/+**
-
-> crimson (red+orange), tangerine (orange+yellow), toxic (yellow+green), ocean (cyan+blue), blurple (blue+purple), panda (black+white)
-
-#### 🏷️ Nametags
-
-* Toggle Hz
-* Toggle Ping
-* Toggle Platform
-* Toggle Special Cosmetics
-* Toggle HUT User
-
-### 💾 Presets
-
-* Save Preset
+| Simple | Better    |
+| ------ | --------- |
+| Red    | Crimson   |
+| Orange | Tangerine |
+| Yellow | Toxic     |
+| Green  |           |
+| Cyan   | Ocean     |
+| Blue   | Blurple   |
+| Pink   |           |
+| Purple |           |
+| Black  | Panda     |
+| White  |           |
 
 ---
 
-## 🔒 Privacy
+## Privacy / Misc
 
-HUT includes several privacy-focused utilities:
-
-* Disable Telemetry
-* Hide HUT User Icon
-* Disable Networking
-* Anti-Track
-* Clear Log Cache
-* Disable After Quit
-
----
-
-## 🔧 Misc
-
-* Toggle Nametags
-* Toggle Optimization
-* Open Sounds Folder
-* Open Presets Folderzzz
+| Privacy            | Misc                |
+| ------------------ | ------------------- |
+| Disable Telemetry  | Toggle Nametags     |
+| Hide HUT User Icon | Toggle Optimization |
+| Disable Networking | Open Sounds Folder  |
+| Anti-Track         | Open Presets Folder |
+| Clear Log Cache    |                     |
+| Disable After Quit |                     |
 
 ---
 
-## 🚧 Development
+## Development
 
-HUT is currently **in development**.
+HUT is still being worked on.
 
-Features may change, break, or be removed as development continues. Some map functionality may also require additional access or may not currently work.
+Stuff will probably break. Some features might get changed, moved, or removed, and some of the maps above may not work yet.
 
-### 🧪 Testing
-
-If you're testing HUT, please report anything that doesn't work and provide as much information as possible so issues can be reproduced and fixed.
+If you find something broken, report it in the Discord. Tell us what you were doing and what happened. Screenshots/videos are always useful.
 
 ---
 
 <div align="center">
 
-### 🦍 HUT — Hulu Utility Tablet
+### HUT — Hulu Utility Tablet
 
-**Built for Gorilla Tag. Built for the community.**
+**Made for Gorilla Tag.**
 
-`Open Source • Utility • Performance • Community`
+`Open Source` • `Utilities` • `Performance` • `Community`
 
 </div>
